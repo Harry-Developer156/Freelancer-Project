@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ammad-Raza">
+    <meta name="description"
+        content="Ammad Raza’s portfolio presenting cutting-edge web development, UI/UX design, and full-stack projects. Dive into clean interfaces, efficient systems, and innovative digital craftsmanship.">
+    <meta name="description"
+        content="Payme - Your trusted partner for seamless online payments and financial solutions.">
+    <meta name="Robots" content="index, follow">
+    <link href="./output.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./Assets/Payme.png">
+    <title>Payme</title>
+
+    <style>
+        @font-face {
+            font-family: 'Gilroy';
+            src: url('./fonts/Gilroy-Regular.ttf');
+        }
+    </style>
+</head>
+<body class="font-gilroy bg-white text-gray-800 overflow-x-hidden max-w-full">
+
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+    <!-- HEADER -->
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+
+    <header class="w-full flex justify-center border-b border-gray-200">
+        <nav class="w-11/12 lg:w-[1170px] flex justify-between items-center py-6">
+
+            <!-- Navigation links -->
+            <div class="flex items-center gap-10">
+                <a href="#home" class="text-3xl font-bold text-[#25A4AD]">Payme</a>
+
+                <ul class="hidden md:flex items-center gap-8 font-medium">
+                    <li><a href="#home" class="hover:text-[#25A4AD] transition">Home</a></li>
+                    <li><a href="#about" class="hover:text-[#25A4AD] transition">About</a></li>
+                    <li><a href="#testimonials" class="hover:text-[#25A4AD] transition">Testimonials</a></li>
+                    <li><a href="#contact" class="hover:text-[#25A4AD] transition">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Sign-in Signup button -->
+            <div class="hidden md:flex items-center gap-6 font-medium">
+                <a href="#" class="hover:text-[#25A4AD] transition border border-[#25A4AD] px-4 py-2 rounded">Sign
+                    in</a>
+                <a href="#" class="hover:text-[#25A4AD] transition border border-[#25A4AD] px-4 py-2 rounded">Sign
+                    up</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button onclick="menu()" class="md:hidden text-3xl">☰</button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu"
+        class="hidden fixed inset-0 bg-white z-50 flex flex-col items-center justify-center gap-6 text-2xl font-semibold">
+        <a href="#home" onclick="menu()">Home</a>
+        <a href="#about" onclick="menu()">About</a>
+        <a href="#testimonials" onclick="menu()">Testimonials</a>
+        <a href="#contact" onclick="menu()">Contact</a>
+        <a href="signin" onclick="menu()">Sign in</a>
+        <a href="signup" onclick="menu()">Sign up</a>
+    </div>
+
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+    <!-- Landing Page -->
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+     
+    <main class="w-full flex flex-col items-center">
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <!-- SECTION 01 -->
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <section id="home" class="w-11/12 max-w-[1170px] py-20 grid grid-cols-1 md:grid-cols-2 gap-10 items-center mx-auto">
+            <div>
+                <h1 class="text-4xl md:text-5xl font-bold leading-snug">
+                    Providing Best <span class="text-[#25A4AD]">Web Services</span>
+                </h1>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    Letter of on become he tended active enable to. Vicinity relation sensible sociable surprise.
+                </p>
+                <div class="mt-6 flex gap-4">
+                    <button
+                        class="px-6 py-3 bg-[#25A4AD] text-white rounded-lg font-semibold hover:bg-[#1e8e95] transition">
+                        Get Started
+                    </button>
+                    <button
+                        class="px-6 py-3 border border-[#25A4AD] text-[#25A4AD] rounded-lg font-semibold hover:bg-[#25A4AD] hover:text-white transition">
+                        Explore
+                    </button>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <img src="./Assets/my-image-01.png" class="w-[350px] md:w-[450px] rounded-t-full" alt="Image">
+            </div>
+        </section>
+                <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <!-- SECTION 02 — Brands -->
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <section class="w-full bg-gray-50 py-10">
+            <div class="w-11/12 max-w-[1170px] mx-auto flex flex-wrap justify-center md:justify-between items-center gap-6 text-xl font-semibold text-gray-500">
+                <h3>Planday</h3>
+                <h3>Umbrago</h3>
+                <h3>Pearlfisher</h3>
+                <h3>Brightpearl</h3>
+                <h3>Planday</h3>
+            </div>
+        </section>
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <!-- SECTION 03 — Services -->
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <section class="w-11/12 lg:w-[1170px] py-20">
+
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-4xl font-bold">Best <span class="text-[#25A4AD]">Services</span></h2>
+                <p class="mt-3 text-gray-600">
+                    Explore the wide range of services we offer to help your business thrive.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 mt-12">
+                <img src="Assets/img1.png" class="rounded-lg shadow-md" alt="Web development services">
+                <img src="Assets/img2.png" class="rounded-lg shadow-md" alt="Web design services">
+                <img src="Assets/img3.png" class="rounded-lg shadow-md" alt="Data management services">
+                <img src="Assets/img4.png" class="rounded-lg shadow-md" alt="SEO optimization services">
+            </div>
+            <div class="text-center mt-8">
+                <button
+                    class="px-8 py-3 bg-[#25A4AD] text-white rounded-lg font-semibold hover:bg-[#1e8e95] transition">
+                    Explore All
+                </button>
+            </div>
+        </section>
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <!-- SECTION 04 — Features -->
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <section class="w-11/12 lg:w-[1170px] py-20">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-4xl font-bold">Our <span class="text-[#25A4AD]">Feature</span></h2>
+                <p class="mt-3 text-gray-600">
+                    Organize tasks smartly and balance team workload stay focused, productive, and avoid burnout.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+                <div class="p-6 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-bold mb-2">Work Load</h3>
+                    <p class="text-gray-600 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam,
+                        dicta nostrum quae asperiores nulla ratione beatae, itaque suscipit et dolores officiis? Debitis
+                        sapiente unde eveniet accusamus doloribus ipsum qui voluptates.</p>
+                    <a href="#" class="text-[#25A4AD] font-semibold">Learn More</a>
+                </div>
+
+                <div class="p-6 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-bold mb-2">Time Tracking</h3>
+                    <p class="text-gray-600 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam,
+                        dicta nostrum quae asperiores nulla ratione beatae, itaque suscipit et dolores officiis? Debitis
+                        sapiente unde eveniet accusamus doloribus ipsum qui voluptates.</p>
+                    <a href="#" class="text-[#25A4AD] font-semibold">Learn More</a>
+                </div>
+
+                <div class="p-6 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-bold mb-2">Collaboration</h3>
+                    <p class="text-gray-600 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam,
+                        dicta nostrum quae asperiores nulla ratione beatae, itaque suscipit et dolores officiis? Debitis
+                        sapiente unde eveniet accusamus doloribus ipsum qui voluptates.</p>
+                    <a href="#" class="text-[#25A4AD] font-semibold">Learn More</a>
+                </div>
+            </div>
+
+            <div class="text-center mt-10">
+                <button
+                    class="px-8 py-3 bg-[#25A4AD] text-white rounded-lg font-semibold hover:bg-[#1e8e95] transition">
+                    Explore All
+                </button>
+            </div>
+        </section>
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <!-- SECTION 05 — Testimonials -->
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <section id="testimonials" class="w-11/12 lg:w-[1170px] py-20 text-center mx-auto">
+
+            <h2 class="text-4xl font-bold">
+                What <span class="text-[#25A4AD]">Clients</span> Say
+            </h2>
+            <p class="mt-3 text-gray-600">
+                Discover how our services have transformed businesses.
+            </p>
+
+            <div class="relative w-full overflow-hidden mt-10">
+                <div id="testimonialSlider" class="flex transition-transform duration-500">
+                    <div class="min-w-full px-6 py-10 border rounded-xl shadow-md max-w-full overflow-hidden">
+                        
+                        <!-- Client 01 Mr. Barry Allen -->
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10 w-full">
+                            <img src="./Assets/Testimonial-01"
+                                class="h-40 w-40 rounded-s-lg object-cover mx-auto md:mx-0"
+                                alt="Client testimonial from Barry Allen">
+                            <div class="text-left">
+                                <p class="text-gray-700 italic leading-relaxed">
+                                    Working with Ammad Raza has been an outstanding experience. From the very beginning,
+                                    Ammad demonstrated exceptional professionalism, clear communication, and a deep
+                                    understanding of my requirements. Every deliverable exceeded my expectations, and
+                                    the entire process felt smooth and efficient. I am genuinely impressed with the
+                                    quality of work delivered. Ammad Raza, it was truly a pleasure collaborating with
+                                    you, and I look forward to working together again in the future.
+                                </p>
+
+                                <div class="flex items-center gap-4 mt-4">
+                                    <img src="./Assets/5-stars.png" class="w-24 h-5" alt="Stars">
+                                    <div>
+                                        <h3 class="font-bold text-xl">Berry Allen</h3>
+                                        <p class="text-gray-600">CEO of BA Enterprises</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Client 2 Black Adam -->
+                    <div class="min-w-full px-6 py-10 border rounded-xl shadow-md max-w-full overflow-hidden">
+
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10 w-full">
+                            <img src="./Assets/Testimonial-02"
+                                class="w-40 h-40 rounded-s-xl object-cover mx-auto md:mx-0"
+                                alt="Client testimonial from Black Adam">
+                            <div class="text-left">
+                                <p class="text-gray-700 italic leading-relaxed">
+                                    The quality of service provided was exceptional from start to finish. Every step of
+                                    the project was handled with precision, professionalism, and a strong commitment to
+                                    excellence. Communication was seamless, deadlines were met without compromise, and
+                                    the final results reflected a deep understanding of what was required. I couldn’t be
+                                    more satisfied with the level of dedication and expertise demonstrated throughout
+                                    the entire process.
+                                </p>
+
+                                <div class="flex items-center gap-4 mt-4">
+                                    <img src="./Assets/5-stars.png" class="w-24 h-5" alt="Stars">
+                                    <div>
+                                        <h3 class="font-bold text-xl">Black Adam</h3>
+                                        <p class="text-gray-600">Director of Thunder Corp</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Client 3 Aurther Curry -->
+                    <div class="min-w-full px-6 py-10 border rounded-xl shadow-md max-w-full overflow-hidden">
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10 w-full">
+                            <img src="./Assets/Testimonial-03"
+                                class="w-40 h-40 rounded-s-lg object-cover mx-auto md:mx-0"
+                                alt="Client testimonial from Aurther Curry">
+                            <div class="text-left">
+                                <p class="text-gray-700 italic leading-relaxed">
+                                    This has been one of the most seamless and positive working experiences I’ve had.
+                                    The attention to detail, creative approach, and consistent reliability made the
+                                    entire collaboration effortless. I appreciated the proactive attitude, clear
+                                    updates, and willingness to go the extra mile to ensure everything was perfect. The
+                                    final outcome far exceeded my expectations, and I would confidently recommend these
+                                    services to anyone seeking top-tier quality.
+                                </p>
+                                <div class="flex items-center gap-4 mt-4">
+                                    <img src="./Assets/5-stars.png" class="w-24 h-5" alt="Stars">
+                                    <div>
+                                        <h3 class="font-bold text-xl">Aurther Curry</h3>
+                                        <p class="text-gray-600">COO at Atlanta group of companies</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Arrows Biutton -->
+                <div class="mt-6 flex justify-center gap-8">
+                    <button id="prevBtn">
+                        <img src="./Assets/arrow-left.png" class="w-14 h-10" alt="Left">
+                    </button>
+
+                    <button id="nextBtn">
+                        <img src="./Assets/arrow-right.png" class="w-14 h-10" alt="Right">
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <!-- SECTION 06 — Pricing -->
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <section class="w-11/12 lg:w-[1170px] py-20 text-center">
+            <h2 class="text-4xl font-bold">
+                Our <span class="text-[#25A4AD]">Pricing Plans</span>
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 mt-10">
+
+                <!-- Card 1 -->
+                <div class="p-8 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-bold mb-2">Starter</h3>
+                    <p class="text-xl font-semibold mb-4">$59 / month</p>
+
+                    <ul class="space-y-2 text-gray-600 text-left">
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Feedback
+                            Categorization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Features
+                            prioritization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png"
+                                alt="checkmark">Real-time collaboration</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Feedback
+                            Categorization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Dev
+                            tools integrations</li>
+                    </ul>
+
+                    <button
+                        class="mt-6 px-6 py-3 bg-[#25A4AD] text-white rounded-lg font-semibold hover:bg-[#1e8e95] transition">
+                        Request Demo
+                    </button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-8 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-bold mb-2">For Teams</h3>
+                    <p class="text-xl font-semibold mb-4">$99 / month</p>
+
+                    <ul class="space-y-2 text-gray-600 text-left">
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Feedback
+                            Categorization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Features
+                            prioritization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png"
+                                alt="checkmark">Real-time collaboration</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Feedback
+                            Categorization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Dev
+                            tools integrations</li>
+                    </ul>
+
+                    <button
+                        class="mt-6 px-6 py-3 bg-[#25A4AD] text-white rounded-lg font-semibold hover:bg-[#1e8e95] transition">
+                        Request Demo
+                    </button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-8 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-bold mb-2">Enterprise</h3>
+                    <p class="text-xl font-semibold mb-4">Custom Pricing</p>
+
+                    <ul class="space-y-2 text-gray-600 text-left">
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Feedback
+                            Categorization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Feedback
+                            Categorization</li>
+                        <li class="flex"><img class="h-5 w-5 mr-1" src="./Assets/checkmark.png" alt="checkmark">Dev
+                            tools integrations</li>
+                    </ul>
+
+                    <button
+                        class="mt-20 px-6 py-3 bg-[#25A4AD] text-white rounded-lg font-semibold hover:bg-[#1e8e95] transition">
+                        Request Demo
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <!-- SECTION 07 — FAQ -->
+        <!-- ////////////////////////////////////////////////////////////////////////// -->
+        <section class="w-11/12 lg:w-[1170px] py-20 max-w-[1170px] mx-auto">
+            <h2 class="text-4xl font-bold text-center">
+                Frequently <span class="text-[#25A4AD]">Asked Questions</span>
+            </h2>
+            <div class="mt-10 space-y-6">
+
+                <!-- Question 01 -->
+                <div class="border rounded-xl p-6">
+                    <button class="faq-question flex justify-between w-full text-left text-xl font-semibold">
+                        <span>What is your refund policy?</span>
+                    </button>
+                    <p class="faq-answer mt-3 text-gray-600 hidden">
+                        We offer a 30-day money-back guarantee on all our plans. If you're not satisfied with our
+                        services within the first 30 days, you can request a full refund by contacting our support team.
+                    </p>
+                </div>
+                <!-- Question 02 -->
+                <div class="border rounded-xl p-6">
+                    <button class="faq-question flex justify-between w-full text-left text-xl font-semibold">
+                        <span>Can I upgrade or downgrade later?</span>
+                    </button>
+                    <p class="faq-answer mt-3 text-gray-600 hidden">
+                        Yes, you can upgrade or downgrade your plan at any time from your account settings or by
+                        contacting our support team.
+                    </p>
+                </div>
+                <!-- Question 03 -->
+                <div class="border rounded-xl p-6">
+                    <button class="faq-question flex justify-between w-full text-left text-xl font-semibold">
+                        <span>Do you offer customer support?</span>
+                    </button>
+                    <p class="faq-answer mt-3 text-gray-600 hidden">
+                        Absolutely! We provide 24/7 customer support through chat, email, and phone.
+                    </p>
+                </div>
+                <!-- Question 04 -->
+                <div class="border rounded-xl p-6">
+                    <button class="faq-question flex justify-between w-full text-left text-xl font-semibold">
+                        <span>Is there a free trial available?</span>
+                    </button>
+                    <p class="faq-answer mt-3 text-gray-600 hidden">
+                        Yes, we offer a 14-day free trial for new users to explore our services and features.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+    <!-- FOOTER -->
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+
+    <footer class="w-full bg-gray-900 text-gray-300 py-20">
+        <div class="w-11/12 lg:w-[1170px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+            <!-- About Payme -->
+            <div id="about">
+                <a href="#home" class="text-3xl font-bold text-white">Payme</a>
+                <p class="mt-3 text-gray-400 hover:text-white">
+                    PayMe is a secure and easy-to-use digital payment platform for fast and convenient transactions. We
+                    provide instant transfers, reliable bill payments, and a smooth user experience. Our mission is to
+                    make digital payments simple, safe, and accessible for everyone.
+                </p>
+            </div>
+            <!-- Quick links -->
+            <div>
+                <h3 class="text-xl font-bold text-white mb-3">Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">Overons</a></li>
+                    <li><a href="#" class="hover:text-white">Social</a></li>
+                    <li><a href="#" class="hover:text-white">Counters</a></li>
+                    <li><a href="#" class="hover:text-white">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Company -->
+            <div>
+                <h3 class="text-xl font-bold text-white mb-3">Company</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+                    <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div id="contact">
+                <h3 class="text-xl font-bold text-white mb-3">Get in touch</h3>
+                <p class="flex mt-2"><img class="h-7 w-7 mr-1" src="./Assets/map.png" alt="Map">Crechterwoord K12 182 DK
+                    Alknjkcb</p>
+                <p class="flex mt-2"><img class="h-7 w-7 mr-1" src="./Assets/whatsapp.png" alt="whatsapp">+92 311
+                    8389316</p>
+                <p class="flex mt-2"><img class="h-7 w-7 mr-1" src="./Assets/communication.png"
+                        alt="email">ar.dev.tech47@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+    <!-- Javascript -->
+    <!-- ////////////////////////////////////////////////////////////////////////// -->
+    <script src="app.js"></script>
+</body>
+
+</html>
+    
+
+
+
+
+
+
+
+</body>
+</html>
